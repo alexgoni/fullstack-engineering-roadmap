@@ -1,0 +1,13 @@
+# Java build outputs
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA local project files
+.idea/
+*.iml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
