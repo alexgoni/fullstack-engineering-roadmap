@@ -1,3 +1,5 @@
+package stage01.part01.day03;
+
 public class Book {
     private String title;
     private String author;

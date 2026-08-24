@@ -1,3 +1,5 @@
+package stage01.part01.day01;
+
 public class TypeComparison {
     public static void main(String[] args) {
         int age = 30;

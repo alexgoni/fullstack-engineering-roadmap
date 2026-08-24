@@ -3,6 +3,7 @@
 *.jar
 *.war
 *.ear
+out/
 
 # IntelliJ IDEA local project files
 .idea/

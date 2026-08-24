@@ -1,3 +1,5 @@
+package stage01.part01.day03;
+
 public class BookDemo {
     public static void main(String[] args) {
         Book book = new Book("Effective Java", "Joshua Bloch");

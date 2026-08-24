@@ -1,3 +1,5 @@
+package stage01.part01.day02;
+
 public class PrimitiveTypes {
     public static void main(String[] args) {
         byte smallNumber = 100;

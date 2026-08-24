@@ -87,16 +87,18 @@ this.title = title;
 
 ### Package and Classpath
 
-현재 Day 03 예제에는 `package` 선언이 없습니다.
+Day 03 예제는 이제 명시적인 `package` 선언을 사용합니다.
 
 ```java
+package stage01.part01.day03;
+
 public class Book {
 }
 ```
 
-이런 class는 default package에 속합니다. default package는 이름이 없는 package입니다.
+`package stage01.part01.day03;`는 이 class가 `stage01.part01.day03`이라는 이름 공간에 속한다는 뜻입니다.
 
-`BookDemo`에서 `Book`을 `import` 없이 사용할 수 있는 이유는 두 class가 같은 default package에 있고, 컴파일러가 같은 위치에서 `Book`을 찾을 수 있기 때문입니다.
+`BookDemo`에서 `Book`을 `import` 없이 사용할 수 있는 이유는 두 class가 같은 package에 있기 때문입니다.
 
 ```text
 day03/
@@ -105,24 +107,20 @@ day03/
 ```
 
 ```powershell
-javac Book.java BookDemo.java
-java BookDemo
+javac stage01/part01/day03/Book.java stage01/part01/day03/BookDemo.java
+java stage01.part01.day03.BookDemo
 ```
 
 `classpath`는 `javac`와 `java`가 class를 찾는 검색 경로입니다. 별도로 지정하지 않으면 보통 현재 디렉터리(`.`)를 기준으로 찾습니다.
 
-그래서 `day03` 폴더에서 실행하면 `day03` 안의 `Book.class`는 자연스럽게 찾을 수 있지만, 다른 폴더의 class는 자동으로 모두 찾는 것이 아닙니다.
+package를 사용하면 class 이름은 package까지 포함한 전체 이름으로 구분됩니다.
 
 ```text
-part01/
-  day01/
-    HelloJava.class
-  day03/
-    Book.class
-    BookDemo.class
+stage01.part01.day03.Book
+stage01.part01.day04.Book
 ```
 
-`BookDemo`에서 `HelloJava`를 사용하고 싶다면, `HelloJava.class`가 있는 위치를 classpath에 포함해야 합니다. 하지만 실제 프로젝트에서는 default package와 직접 classpath 조작보다 명시적인 package 구조와 빌드 도구를 사용합니다.
+그래서 Day 03에도 `Book`이 있고 Day 04에도 `Book`이 있어도, package가 다르면 서로 다른 class로 인식됩니다.
 
 처음에는 이렇게 기억합니다.
 
@@ -134,7 +132,7 @@ classpath
 -> javac/java가 class를 찾는 검색 경로
 
 default package
--> package 선언이 없는 이름 없는 package
+-> package 선언이 없는 이름 없는 package. 학습 초반에는 편하지만 class가 늘어나면 이름 충돌이 생기기 쉽다.
 ```
 
 ### `java.lang` and Basic Exceptions
@@ -177,8 +175,9 @@ book.rent();
 `Book` 객체를 만들고 상태를 출력합니다.
 
 ```powershell
-javac Book.java BookDemo.java
-java BookDemo
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day03\Book.java stage01\part01\day03\BookDemo.java
+java stage01.part01.day03.BookDemo
 ```
 
 ## Checklist

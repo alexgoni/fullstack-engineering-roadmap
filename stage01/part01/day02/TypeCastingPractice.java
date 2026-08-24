@@ -1,3 +1,5 @@
+package stage01.part01.day02;
+
 public class TypeCastingPractice {
     public static void main(String[] args) {
         int count = 10;

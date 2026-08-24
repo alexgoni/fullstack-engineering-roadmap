@@ -107,8 +107,9 @@ int roundedDown = (int) price;
 변수 선언, 할당, 초기화를 확인합니다.
 
 ```powershell
-javac VariableBasics.java
-java VariableBasics
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day02\VariableBasics.java
+java stage01.part01.day02.VariableBasics
 ```
 
 ### 2. PrimitiveTypes
@@ -116,8 +117,9 @@ java VariableBasics
 Java primitive type 8개를 직접 출력합니다.
 
 ```powershell
-javac PrimitiveTypes.java
-java PrimitiveTypes
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day02\PrimitiveTypes.java
+java stage01.part01.day02.PrimitiveTypes
 ```
 
 ### 3. OperatorPractice
@@ -125,8 +127,9 @@ java PrimitiveTypes
 산술, 비교, 논리 연산자를 확인합니다.
 
 ```powershell
-javac OperatorPractice.java
-java OperatorPractice
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day02\OperatorPractice.java
+java stage01.part01.day02.OperatorPractice
 ```
 
 ### 4. TypeCastingPractice
@@ -134,8 +137,9 @@ java OperatorPractice
 자동 타입 변환과 명시적 타입 변환을 확인합니다.
 
 ```powershell
-javac TypeCastingPractice.java
-java TypeCastingPractice
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day02\TypeCastingPractice.java
+java stage01.part01.day02.TypeCastingPractice
 ```
 
 ## Checklist

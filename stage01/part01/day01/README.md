@@ -149,8 +149,9 @@ PowerShell에서 아래와 같은 메시지가 나오면 현재 터미널이 Jav
 `main` 메서드와 출력문을 확인합니다.
 
 ```powershell
-javac HelloJava.java
-java HelloJava
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day01\HelloJava.java
+java stage01.part01.day01.HelloJava
 ```
 
 ### 2. TypeComparison
@@ -158,8 +159,9 @@ java HelloJava
 Java의 기본 타입과 참조 타입을 확인합니다.
 
 ```powershell
-javac TypeComparison.java
-java TypeComparison
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day01\TypeComparison.java
+java stage01.part01.day01.TypeComparison
 ```
 
 ### 3. EqualityCheck
@@ -167,8 +169,9 @@ java TypeComparison
 `==`와 `.equals()`의 차이를 확인합니다.
 
 ```powershell
-javac EqualityCheck.java
-java EqualityCheck
+cd D:\workspace\fullstack-engineering-roadmap
+javac stage01\part01\day01\EqualityCheck.java
+java stage01.part01.day01.EqualityCheck
 ```
 
 ## Checklist
