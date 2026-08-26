@@ -15,9 +15,18 @@ Stage 01은 Spring Boot를 배우기 전에 필요한 Java와 SQL 기초 체력�
 ```text
 stage01/
   part01/
-    day01/
+    Java Development Basics
+  part02/
+    SQL Basics
   notes/
 ```
+
+## Parts
+
+| Part | Topic | Goal |
+|---|---|---|
+| Part 01 | Java Development Basics | Spring Boot를 배우기 전에 필요한 Java 문법과 객체 모델을 익힌다. |
+| Part 02 | SQL Basics | Database를 직접 조회하고 설계하기 위한 SQL 기본기를 익힌다. |
 
 ## Definition of Done
 
