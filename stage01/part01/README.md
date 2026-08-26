@@ -26,7 +26,7 @@ Part 01은 Java 개발 환경, 실행 흐름, 타입, 객체 모델의 기본 �
 | Day 04 | method와 encapsulation | Book 대여/반납 규칙 |
 | Day 05 | static과 final | Counter, StaticDemo |
 | Day 06 | 배열과 반복문 | ArrayTypingDrill, ArrayDemo, ForEachDemo |
-| Day 07 | 조건문과 분기 | 상태에 따라 다른 흐름 만들기 |
+| Day 07 | 조건문과 분기 | ConditionQuizDrill, GradeDemo, LoginAccessDemo |
 | Day 08 | 배열 심화와 `null` | 배열의 한계와 주의점 |
 | Day 09 | enum | 명확한 상태 표현 |
 | Day 10 | List와 컬렉션 | 여러 객체 다루기 |
