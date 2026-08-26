@@ -25,7 +25,7 @@ Part 01은 Java 개발 환경, 실행 흐름, 타입, 객체 모델의 기본 �
 | Day 03 | class, constructor, package, classpath | Book, BookDemo |
 | Day 04 | method와 encapsulation | Book 대여/반납 규칙 |
 | Day 05 | static과 final | Counter, StaticDemo |
-| Day 06 | 배열과 반복문 | ArrayDemo, ForEachDemo |
+| Day 06 | 배열과 반복문 | ArrayTypingDrill, ArrayDemo, ForEachDemo |
 | Day 07 | 조건문과 분기 | 상태에 따라 다른 흐름 만들기 |
 | Day 08 | 배열 심화와 `null` | 배열의 한계와 주의점 |
 | Day 09 | enum | 명확한 상태 표현 |
@@ -34,6 +34,12 @@ Part 01은 Java 개발 환경, 실행 흐름, 타입, 객체 모델의 기본 �
 | Day 12 | interface | 역할과 구현 분리 |
 | Day 13 | record | 값을 담는 간단한 객체 |
 | Day 14 | Mini project | Book Rental v1 |
+
+## Practice Rule
+
+사용자가 특정 개념을 직접 타이핑하며 익히고 싶다고 요청하면, 타이핑용 `Drill` 파일을 추가합니다.
+
+타이핑용 파일은 처음부터 정답을 모두 채워두지 않고, 사용자가 단계별로 직접 작성할 수 있는 최소 뼈대만 둡니다. 별도의 완성 예제는 꼭 필요할 때만 추가합니다.
 
 ## Retrospective Questions
 
