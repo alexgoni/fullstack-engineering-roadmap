@@ -18,3 +18,11 @@
 - reference type: 객체의 위치를 참조하는 타입. class, interface, array, enum, record 등이 여기에 속한다.
 - launcher: 프로그램 실행을 시작하는 도구. Java에서는 `java` 명령이 JVM을 띄우고 지정한 class의 `main` 메서드를 실행한다.
 - runtime: 프로그램이 실제로 실행되는 환경이나 실행 시점.
+- modifier: class, field, method, constructor 선언의 성격을 바꾸는 키워드. 예: `public`, `private`, `static`, `final`.
+- return type: method가 실행을 마친 뒤 돌려주는 값의 타입. 돌려주는 값이 없으면 `void`를 사용한다.
+- parameter: method나 constructor가 호출될 때 받는 값의 선언. 예: `String[] args`.
+- constructor: 객체를 만들 때 실행되는 특별한 선언. class 이름과 같고 return type이 없다.
+- compilation unit: Java 컴파일의 기본 단위. 보통 하나의 `.java` 파일을 의미하며, `package`, `import`, top-level type 선언으로 구성된다.
+- enum: 정해진 선택지 중 하나를 표현하는 타입 선언. 예: `BookStatus`.
+- enum constant: enum 타입 안에 미리 선언된 고정 값. 예: `BookStatus.AVAILABLE`.
+- switch: 하나의 값을 기준으로 여러 `case` 중 하나로 분기하는 문법.

@@ -28,7 +28,7 @@ Part 01은 Java 개발 환경, 실행 흐름, 타입, 객체 모델의 기본 �
 | Day 06 | 배열과 반복문 | ArrayTypingDrill, ArrayDemo, ForEachDemo |
 | Day 07 | 조건문과 분기 | ConditionQuizDrill, GradeDemo, LoginAccessDemo |
 | Day 08 | 배열 심화와 `null` | ArrayDefaultValueDemo, NullArrayDemo |
-| Day 09 | enum | 명확한 상태 표현 |
+| Day 09 | enum | BookStatus, EnumDrill, EnumDemo, BookWithStatus, BookStatusDemo |
 | Day 10 | List와 컬렉션 | 여러 객체 다루기 |
 | Day 11 | 객체 배열과 객체 리스트 | Book Rental 도메인 확장 |
 | Day 12 | interface | 역할과 구현 분리 |
@@ -40,6 +40,10 @@ Part 01은 Java 개발 환경, 실행 흐름, 타입, 객체 모델의 기본 �
 사용자가 특정 개념을 직접 타이핑하며 익히고 싶다고 요청하면, 타이핑용 `Drill` 파일을 추가합니다.
 
 타이핑용 파일은 처음부터 정답을 모두 채워두지 않고, 사용자가 단계별로 직접 작성할 수 있는 최소 뼈대만 둡니다. 별도의 완성 예제는 꼭 필요할 때만 추가합니다.
+
+## Notes
+
+- [Java Declaration Syntax](../notes/java-declaration-syntax.md)
 
 ## Retrospective Questions
 
