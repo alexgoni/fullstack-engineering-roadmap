@@ -26,3 +26,14 @@
 - enum: 정해진 선택지 중 하나를 표현하는 타입 선언. 예: `BookStatus`.
 - enum constant: enum 타입 안에 미리 선언된 고정 값. 예: `BookStatus.AVAILABLE`.
 - switch: 하나의 값을 기준으로 여러 `case` 중 하나로 분기하는 문법.
+- generic: 타입을 parameter처럼 받아서 사용하는 문법. 예: `List<String>`.
+- diamond operator: generic 객체 생성 시 오른쪽 타입 인자를 생략하고 `<>`로 타입 추론을 맡기는 문법. 예: `new ArrayList<>()`.
+- raw type: generic 타입 인자를 쓰지 않은 오래된 형태. 예: `new ArrayList()`.
+- interface: class가 구현해야 할 기능의 약속을 표현하는 타입.
+- implementation: interface의 약속을 실제 코드로 구현한 class.
+- wrapper class: primitive 값을 객체처럼 다루기 위한 class. 예: `int`의 wrapper는 `Integer`.
+- autoboxing: primitive 값이 wrapper 객체로 자동 변환되는 것.
+- unboxing: wrapper 객체가 primitive 값으로 자동 변환되는 것.
+- Iterable: 값을 하나씩 꺼내 순회할 수 있음을 나타내는 interface.
+- Iterator: 순회 중 다음 값이 있는지 확인하고 다음 값을 꺼내는 객체.
+- toString: 객체를 문자열로 표현할 때 호출되는 method.

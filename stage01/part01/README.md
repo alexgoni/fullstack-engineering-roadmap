@@ -29,7 +29,7 @@ Part 01은 Java 개발 환경, 실행 흐름, 타입, 객체 모델의 기본 �
 | Day 07 | 조건문과 분기 | ConditionQuizDrill, GradeDemo, LoginAccessDemo |
 | Day 08 | 배열 심화와 `null` | ArrayDefaultValueDemo, NullArrayDemo |
 | Day 09 | enum | BookStatus, EnumDrill, EnumDemo, BookWithStatus, BookStatusDemo |
-| Day 10 | List와 컬렉션 | 여러 객체 다루기 |
+| Day 10 | List와 컬렉션 | ListDrill, ListDemo, Book, BookStatus, BookListDemo |
 | Day 11 | 객체 배열과 객체 리스트 | Book Rental 도메인 확장 |
 | Day 12 | interface | 역할과 구현 분리 |
 | Day 13 | record | 값을 담는 간단한 객체 |
