@@ -1,10 +1,8 @@
 # 배열과 반복문
 
-## 반복문에서 인덱스가 필요한 순간은 언제일까요?
+배열은 같은 타입의 요소를 정해진 개수만큼 담습니다. 위치가 필요할 때는 인덱스를 사용하고, 값만 읽을 때는 TypeScript의 `for...of`와 비슷한 향상된 `for`문을 사용할 수 있습니다.
 
-배열을 만들면 길이가 고정됩니다. 요소를 읽기만 할 때는 TypeScript의 `for...of`와 비슷한 향상된 `for`문을 쓸 수 있습니다. 위치에 따라 원소를 교체할 때는 인덱스를 사용합니다.
-
-### 실행 예제
+## 실행 예제
 
 ```java
 int[] scores = {90, 80, 100};
@@ -28,9 +26,9 @@ System.out.println((double) total / scores.length);
 90.0
 ```
 
-배열의 길이는 `length` 필드로 읽습니다. 길이가 3이면 마지막 인덱스는 2입니다. `i <= scores.length`라고 쓰면 마지막 반복에서 존재하지 않는 원소에 접근해 `ArrayIndexOutOfBoundsException`이 발생합니다.
+첫 번째 반복문은 인덱스와 점수를 함께 출력합니다. `scores.length`가 3이므로 유효한 인덱스는 0, 1, 2입니다. 조건을 `i <= scores.length`로 바꾸면 `scores[3]`에서 `ArrayIndexOutOfBoundsException`이 발생합니다.
 
-`for (int score : scores)`에서 `score`는 현재 원소의 값을 복사한 지역 변수입니다. 이 변수에 새 숫자를 대입해도 배열에는 반영되지 않습니다. 원소 수를 바꿔야 할 때는 [가변 목록](10-lists-and-generics.md)을 사용합니다.
+두 번째 반복문은 각 점수를 `total`에 더합니다. `score`는 배열에서 읽은 정수의 복사본이므로 `score`에 새 값을 대입해도 원래 점수는 바뀌지 않습니다.
 
 ## 직접 해보기
 

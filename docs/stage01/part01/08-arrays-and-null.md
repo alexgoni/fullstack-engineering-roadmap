@@ -1,10 +1,8 @@
 # 배열과 null
 
-## 배열이 없을 때와 배열 안의 값이 없을 때는 어떻게 다를까요?
+배열을 가리키는 변수와 배열 안의 각 요소는 별개의 값을 가집니다. `new String[2]`는 두 칸짜리 배열을 만들고 각 칸을 `null`로 초기화합니다.
 
-`int`는 기본 타입이지만 `int[]`는 배열 객체를 가리키는 참조 타입입니다. `String`과 `String[]` 모두 `null`을 가질 수 있습니다. 배열의 존재 여부와 각 칸의 값은 따로 확인합니다.
-
-### 실행 예제
+## 실행 예제
 
 ```java
 int[] numbers = new int[1];
@@ -29,7 +27,7 @@ false
 null
 ```
 
-배열의 각 칸은 요소 타입에 맞는 기본값으로 초기화됩니다. 반면 메서드 안의 지역 변수는 사용 전에 직접 값을 할당해야 합니다. 배열은 `length` 필드, 문자열은 `length()` 메서드로 길이를 읽습니다.
+`int` 배열의 기본값은 `0`, `boolean` 배열은 `false`입니다. `names`에는 두 칸이 있고 첫 칸에만 빈 문자열을 넣었습니다. 그래서 `names.length`는 2, `names[0].length()`는 0입니다. 두 번째 칸은 여전히 `null`입니다.
 
 | `names`의 값    | `names.length`       | `names[0]`                     |
 | --------------- | -------------------- | ------------------------------ |
@@ -37,7 +35,7 @@ null
 | `new String[0]` | 0                    | ArrayIndexOutOfBoundsException |
 | `new String[1]` | 1                    | `null`                         |
 
-마지막 경우에 `names[0]`을 출력할 수는 있지만, 그 값에서 `length()`를 호출하면 `NullPointerException`이 발생합니다.
+마지막 행에서 `names[0]`을 출력하면 `null`이 보입니다. 여기에 `length()`를 호출하면 `NullPointerException`이 발생합니다.
 
 ## 직접 해보기
 
