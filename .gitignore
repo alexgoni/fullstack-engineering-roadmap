@@ -10,5 +10,7 @@ out/
 *.iml
 
 # OS/editor noise
+.vscode/
+*.code-workspace
 .DS_Store
 Thumbs.db
