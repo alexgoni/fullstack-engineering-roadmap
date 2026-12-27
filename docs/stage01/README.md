@@ -19,13 +19,10 @@ Java로 도서 대여 같은 작은 업무 규칙을 표현하고, SQL로 관련
 | [09](part01/09-enums.md)                    | `enum`과 도서 상태       | 분실 상태를 추가하면 무엇이 달라질까?            |
 | [10](part01/10-lists-and-generics.md)       | `List`와 컬렉션          | 값 삭제와 인덱스 삭제는 어떻게 구분할까?         |
 | 11                                          | 객체 배열과 객체 리스트  | 같은 객체를 두 목록에 넣고 변경하면 어떻게 될까? |
-| 12                                          | 인터페이스               | 구현을 바꿔도 유지할 동작은 무엇일까?            |
-| 13                                          | record                   | 값을 표현하는 데 어떤 정보가 필요할까?           |
-| 14                                          | Book Rental v1           | 도서 대여 규칙을 어떻게 검증할까?                |
-
-### 참고 노트
-
-[용어 사전](notes/glossary.md) · [Java 선언 문법](notes/java-declaration-syntax.md) · [TypeScript와 Java 비교](notes/typescript-vs-java.md)
+| 12                                          | 오류와 예외 처리         | 예외를 어디서 잡고 언제 호출자에게 넘길까?       |
+| 13                                          | 인터페이스               | 구현을 바꿔도 유지할 동작은 무엇일까?            |
+| 14                                          | record                   | 값을 표현하는 데 어떤 정보가 필요할까?           |
+| 15                                          | Book Rental v1           | 도서 대여 규칙을 어떻게 검증할까?                |
 
 ## Part 02 — SQL 기초 (예정)
 
