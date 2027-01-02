@@ -24,9 +24,31 @@ Java로 도서 대여 같은 작은 업무 규칙을 표현하고, SQL로 관련
 | [14](part01/14-records.md)                 | record                   | 값을 표현하는 데 어떤 정보가 필요할까?           |
 | [15](../../projects/bookrental/README.md)   | Book Rental v1           | 도서 대여 규칙을 어떻게 검증할까?                |
 
-## Part 02 — SQL 기초 (예정)
+## Part 02 — SQL 기초
+
+**01번 데이터베이스, RDBMS와 SQL**을 마쳤습니다. 다음은 **02번 PostgreSQL 설치와 개발 환경 구성**입니다.
 
 테이블의 기본 키와 외래 키를 정하고, SELECT와 JOIN으로 여러 테이블을 조회합니다. 데이터 변경과 트랜잭션을 연습하고 인덱스가 조회에 미치는 영향을 살펴봅니다.
+
+학습 문서는 [part02/](part02/)에, 독립적인 SQL 실습은 [playground/sql/](../../playground/sql/)에 모읍니다.
+
+| 순서 | 학습 주제 |
+| --- | --- |
+| [01](part02/01-databases-and-sql.md) | 데이터베이스, RDBMS와 SQL |
+| 02 | PostgreSQL 설치와 개발 환경 구성 |
+| 03 | 테이블, 컬럼과 데이터 타입 |
+| 04 | 기본 키와 제약 조건 |
+| 05 | 데이터 추가와 조회 (`INSERT`, `SELECT`) |
+| 06 | 조건 검색 (`WHERE`와 조건 연산자) |
+| 07 | 데이터 수정과 삭제 (`UPDATE`, `DELETE`) |
+| 08 | 정렬과 페이지 나누기 (`ORDER BY`, `LIMIT`, `OFFSET`) |
+| 09 | 외래 키와 테이블 관계 |
+| 10 | 여러 테이블 조회 (`JOIN`) |
+| 11 | 집계 함수, `GROUP BY`와 `HAVING` |
+| 12 | 서브쿼리 |
+| 13 | 트랜잭션과 ACID |
+| 14 | 인덱스와 실행 계획 |
+| 15 | Book Rental v2 — 데이터베이스 설계 |
 
 ## Stage 완료 기준
 
