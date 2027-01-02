@@ -1,27 +1,39 @@
 package projects.bookrental;
 
-import java.util.ArrayList;
-import java.util.List;
-
 public class Main {
     public static void main(String[] args) {
-        List<Book> books = new ArrayList<>();
+        Library library = new Library();
 
-        books.add(new Book("Clean Code"));
-        books.add(new Book("Effective Java"));
-        books.add(new Book("Head First Java"));
+        BookSummary book1 = library.registerBook("Clean Code");
+        BookSummary book2 = library.registerBook("Effective Java");
+        library.registerBook("Head First Java");
 
-        books.get(1).rent();
+        library.rentBook(book1.id());
+        library.markBookLost(book2.id());
 
-        int rentedCount = 0;
-        System.out.println("Available books:");
-        for (Book book : books) {
-            if (book.getStatus() == BookStatus.AVAILABLE) {
-                System.out.println("- " + book.getTitle());
-            } else if (book.getStatus() == BookStatus.RENTED) {
-                rentedCount++;
-            }
+        System.out.println("=== 전체 도서 ===");
+        for (BookSummary book : library.getBooks()) {
+            System.out.println(book.title() + " - " + book.status());
         }
-        System.out.println("Rented books: " + rentedCount);
+
+        System.out.println("\n=== 대여 가능한 도서 ===");
+        printAvailableBooks(library);
+
+        System.out.println("\n=== 중복 대여 ===");
+        try {
+            library.rentBook(book1.id());
+        } catch (IllegalStateException e) {
+            System.out.println(e.getMessage());
+        }
+
+        library.returnBook(book1.id());
+        System.out.println("\n=== 반납 후 대여 가능한 도서 ===");
+        printAvailableBooks(library);
+    }
+
+    private static void printAvailableBooks(Library library) {
+        for (BookSummary book : library.getAvailableBooks()) {
+            System.out.println(book.title());
+        }
     }
 }

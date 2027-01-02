@@ -1,7 +1,10 @@
 package projects.bookrental;
 
+import java.util.UUID;
+
 public class Book {
-    private String title;
+    private final UUID id;
+    private final String title;
     private BookStatus status;
 
     public Book(String title) {
@@ -9,9 +12,12 @@ public class Book {
             throw new IllegalArgumentException("title must not be blank");
         }
 
+        this.id = UUID.randomUUID();
         this.title = title;
         this.status = BookStatus.AVAILABLE;
     }
+
+    public UUID getId() { return id; }
 
     public String getTitle() {
         return title;
@@ -35,5 +41,13 @@ public class Book {
         }
 
         status = BookStatus.LOST;
+    }
+
+    public void returnBook() {
+        if (status != BookStatus.RENTED) {
+            throw new IllegalStateException("only can return rented book");
+        }
+
+        status = BookStatus.AVAILABLE;
     }
 }
